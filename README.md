@@ -19,10 +19,10 @@ An end-to-end data analytics project on the **Olist Brazilian e-commerce dataset
 ## 📊 Dashboard Preview
 
 ### Page 1 – Sales Performance Overview
-[Sales Overview](https://github.com/vishalbaliyan4/python-powerbi-ecommerce-analystics/blob/main/delivery_reviews.png)
+[Sales Overview](https://github.com/vishalbaliyan4/python-powerbi-ecommerce-analystics/blob/main/sales_overview.png)
 
 ### Page 2 – Delivery Performance & Customer Reviews
-![Delivery and Reviews](images/delivery_reviews.png)
+[Delivery and Reviews](https://github.com/vishalbaliyan4/python-powerbi-ecommerce-analystics/blob/main/delivery_reviews.png)
 
 ---
 
