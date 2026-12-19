@@ -19,7 +19,7 @@ An end-to-end data analytics project on the **Olist Brazilian e-commerce dataset
 ## 📊 Dashboard Preview
 
 ### Page 1 – Sales Performance Overview
-![Sales Overview](images/sales_overview.png)
+![Sales Overview]([images/sales_overview.png](https://github.com/vishalbaliyan4/olist-ecommerce-analytics/blob/main/delivery_reviews.png))
 
 ### Page 2 – Delivery Performance & Customer Reviews
 ![Delivery and Reviews](images/delivery_reviews.png)
